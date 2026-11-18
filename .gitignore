@@ -2,3 +2,5 @@
 *_solved.ipynb
 data/
 .ipynb_checkpoints/
+__pycache__/
+*.pt
